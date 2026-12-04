@@ -6,3 +6,4 @@ production
 *.pdf
 api
 *.html
+*.bak
